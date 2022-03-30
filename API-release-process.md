@@ -1,7 +1,7 @@
 ## Rolling back to a previous release
 
 ### Production
-Production ror-api Docker images are tagged with the release version, so it's possible to revert to a previous release by manually triggering a Terraform run that pulls a Docker image with a pervious release tag.
+Production ror-api Docker images are tagged with the release version, so it's possible to revert to a previous release by manually triggering a Terraform run that pulls a Docker image with a previous release tag.
 
 1. In https://github.com/ror-community/new-deployment/blob/master/ror/services/api/_ror-api.auto.tfvars, revert ```sha``` and ```version``` to the values that correspond to a previous release
 2. Commit and push the changes to new-deployment/master
